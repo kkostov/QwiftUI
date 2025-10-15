@@ -28,7 +28,7 @@ https://github.com/user-attachments/assets/a44f46ac-f1fb-4c79-9c0a-825117e95283
 
 This is hardcoded for now:
 
-The Package.swift is configured to expect the qt6 headers in a location used by Homebrew (brew install qt): `opt/homebrew/Cellar/qt/6.9.1` for macOS
+The Package.swift is configured to expect the qt6 headers in a location used by Homebrew (brew install qt): `/opt/homebrew/opt/qt` for macOS
 
 On Linux, the path is set to `/usr/include/qt6` which is the default on Fedora.
 

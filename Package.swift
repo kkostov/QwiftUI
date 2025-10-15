@@ -21,12 +21,16 @@ let package = Package(
             cxxSettings: [
                 .unsafeFlags([
                     "-std=c++17",
-                    "-I/opt/homebrew/Cellar/qt/6.9.1/include",
-                    "-I/opt/homebrew/Cellar/qt/6.9.1/include/QtCore",
-                    "-I/opt/homebrew/Cellar/qt/6.9.1/include/QtWidgets",
-                    "-I/opt/homebrew/Cellar/qt/6.9.1/include/QtGui",
-                    "-I/opt/homebrew/Cellar/qt/6.9.1/include/QtTest",
-                    "-F/opt/homebrew/Cellar/qt/6.9.1/lib",
+                    "-I/opt/homebrew/opt/qt/include",
+                    "-I/opt/homebrew/opt/qt/include/QtCore",
+                    "-I/opt/homebrew/opt/qt/lib/QtCore.framework/Headers",
+                    "-I/opt/homebrew/opt/qt/include/QtWidgets",
+                    "-I/opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers",
+                    "-I/opt/homebrew/opt/qt/include/QtGui",
+                    "-I/opt/homebrew/opt/qt/lib/QtGui.framework/Headers",
+                    "-I/opt/homebrew/opt/qt/include/QtTest",
+                    "-I/opt/homebrew/opt/qt/lib/QtTest.framework/Headers",
+                    "-F/opt/homebrew/opt/qt/lib",
                 ])
             ],
             swiftSettings: [
@@ -35,7 +39,7 @@ let package = Package(
             ],
             linkerSettings: [
                 .unsafeFlags([
-                    "-F/opt/homebrew/Cellar/qt/6.9.1/lib",
+                    "-F/opt/homebrew/opt/qt/lib",
                     "-framework", "QtCore",
                     "-framework", "QtWidgets",
                     "-framework", "QtGui",
@@ -71,7 +75,7 @@ let package = Package(
             ],
             linkerSettings: [
                 .unsafeFlags([
-                    "-F/opt/homebrew/Cellar/qt/6.9.1/lib",
+                    "-F/opt/homebrew/opt/qt/lib",
                     "-framework", "QtTest",  // Link Qt Test framework
                 ])
             ]
